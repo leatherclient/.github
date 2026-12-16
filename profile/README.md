@@ -1,5 +1,7 @@
 ## Leather Client
 
-Free Minecraft client and launcher.
+[Leather Client](https://leatherclient.net) is a free Minecraft client and launcher.
 
-Get it at [leatherclient.net](https://leatherclient.net) or hop in the [Discord](https://discord.gg/r3TPfKWbRV) if you need help.
+Download the Client from: [leatherclient.net](https://leatherclient.net)
+Join our [Discord Server](https://discord.gg/r3TPfKWbRV)
+Feel Free to create a ticket on our server if you need any help!
