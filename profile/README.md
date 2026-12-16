@@ -1,3 +1,4 @@
+![Uploading channels4_banner.png…]()
 ## Leather Client
 
 [Leather Client](https://leatherclient.net) is a free Minecraft client and launcher.
