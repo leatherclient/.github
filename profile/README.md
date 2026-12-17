@@ -12,7 +12,7 @@ Redistribution, modification, or unauthorized distribution of Leather Client is 
 
 Violations of these terms may result in the termination of your license to use Leather Client. We reserve the right to pursue appropriate legal action, including takedown requests against unauthorized copies or applications distributing Leather Client. Continued violations may lead to further legal consequences.
 
-Licensed under [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
+Licensed under [DogeGage source-available 1.0.0](https://dogegage.com/licenses/source-available-1.0).
 
 ## Development
 
