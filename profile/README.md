@@ -10,9 +10,9 @@ Download the client at [leatherclient.net](https://leatherclient.net) or join ou
 
 Redistribution, modification, or unauthorized distribution of Leather Client is strictly prohibited.
 
-Violations may result in legal action, including takedown requests against unauthorized copies or applications distributing Leather Client. Continued violations may lead to further legal consequences.
+Violations of these terms may result in the termination of your license to use Leather Client. We reserve the right to pursue appropriate legal action, including takedown requests against unauthorized copies or applications distributing Leather Client. Continued violations may lead to further legal consequences.
 
-Licensed under "PolyForm Strict 1.0.0" (https://polyformproject.org/licenses/strict/1.0.0).
+Licensed under [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
 
 ## Development
 
