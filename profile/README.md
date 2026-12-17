@@ -14,6 +14,4 @@ Violations of these terms may result in the termination of your license to use L
 
 Licensed under [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
 
-## Development
-
-Leather Client is NOT AI-generated slop. The vast majority of our code is human-written. We do use AI-assisted tools here and there, but all actual development and backend work are done 100% by humans.
+Before you grab your pitchforks and start yelling "AI SLOP", hear us out. The vast majority of Leather Client's code is human-written. We do use AI-assisted tools here and there, but all actual development and backend work are done 100% by humans.
