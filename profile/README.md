@@ -6,11 +6,9 @@ Leather Client is a Minecraft client and launcher with its own companion mod, co
 - Join our Discord Server: [Leather Client](https://discord.com/invite/EQrv8BGKc8)
 Feel free to create a ticket on our Discord server if you need any help!
 
-Is it safe to download?
+**Is it safe to download?** Yes! Our code is publicly available, so feel free to inspect it yourself.
 
-Yes! Our code is publicly available, so feel free to inspect it yourself.
-
-__License & Usage__
+## License & Usage
 
 Redistribution, modification, or unauthorized distribution of Leather Client is strictly prohibited.
 
