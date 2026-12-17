@@ -16,3 +16,7 @@ Redistribution, modification, or unauthorized distribution of Leather Client is 
 Violations may result in legal action, including takedown requests against unauthorized copies or applications distributing Leather Client. Continued violations may lead to further legal consequences.
 
 Licensed under [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
+
+## Development
+
+Leather Client is NOT AI-generated slop. The vast majority of our code is human-written. We do use AI-assisted tools here and there, but all actual development and backend work are done 100% by humans.
