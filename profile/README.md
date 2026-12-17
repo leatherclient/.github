@@ -1,7 +1,7 @@
 # Leather Client
 
 #  IMPORTANT
-- Leather is currently prepping to go source available, If you see this notice it means its still closed source. check back in ~12h
+- Leather is currently prepping to go source available, if you see this notice it means its still closed source. check back in ~12h
 
 Leather Client is a Minecraft client and launcher with its own companion mod, cosmetics, friends system, DMs, and more.
 
