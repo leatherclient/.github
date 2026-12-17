@@ -17,6 +17,3 @@ Violations of these terms may result in the termination of your license to use L
 
 Licensed under [DogeGage source-available 1.0.0](https://dogegage.com/licenses/source-available-1.0).
 
-## Development
-
-Before you grab your pitchforks and start yelling "AI SLOP", hear us out. The vast majority of Leather Client's code is human-written. We do use AI-assisted tools here and there, but all actual development and backend work are done 100% by humans.
